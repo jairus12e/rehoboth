@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Business details (phone, WhatsApp, address, maps link, disclaimer, JSON-LD) live only in `src/lib/site.ts`; components import from there so contact info never drifts.
+- The site is one long page by explicit user request: sections are `src/components/site/*` rendered from `src/routes/index.tsx`, navigated by `#id` anchors.
+- The contact form has no backend; it validates with zod and opens a prefilled WhatsApp message via `buildEnquiryMessage`.
+- Stats and testimonials are placeholder components flagged `isPlaceholder`; replace with real data only.
