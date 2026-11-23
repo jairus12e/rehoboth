@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { GraduationCap, Menu, Phone, X } from "lucide-react";
+import { Menu, Phone, X } from "lucide-react";
+import logoAsset from "@/assets/rehoboth-logo.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { NAV_LINKS, SITE, TEL_HREF } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -29,35 +30,18 @@ export function Header() {
       <div className="container-page flex h-16 items-center justify-between gap-4 sm:h-20">
         <a
           href="#home"
-          className="flex items-center gap-2.5 rounded-md"
+          className="rounded-md"
           onClick={() => setOpen(false)}
           aria-label={`${SITE.name} — back to top`}
         >
-          <span
-            className={cn(
-              "grid size-9 place-items-center rounded-full transition-colors",
-              solid ? "bg-primary text-gold" : "bg-primary-foreground/10 text-gold",
-            )}
-          >
-            <GraduationCap className="size-5" aria-hidden="true" />
-          </span>
-          <span className="leading-tight">
-            <span
-              className={cn(
-                "block font-serif text-lg font-semibold transition-colors",
-                solid ? "text-foreground" : "text-primary-foreground",
-              )}
-            >
-              Rehoboth
-            </span>
-            <span
-              className={cn(
-                "block text-[0.65rem] font-medium tracking-[0.2em] uppercase transition-colors",
-                solid ? "text-muted-foreground" : "text-ink-muted",
-              )}
-            >
-              Academic Services
-            </span>
+          <span className="grid place-items-center rounded-xl border border-border bg-card px-2 py-1.5 shadow-soft sm:px-2.5 sm:py-2">
+            <img
+              src={logoAsset.url}
+              alt="Rehoboth Academic Services"
+              width={572}
+              height={266}
+              className="h-9 w-auto sm:h-10 lg:h-11"
+            />
           </span>
         </a>
 
