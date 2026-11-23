@@ -6,9 +6,9 @@ import { SectionHeading } from "./SectionHeading";
  * Set `isPlaceholder: false` once a real review has been added.
  */
 const TESTIMONIALS = [
-  { quote: "Replace this text with a real review from a student you have supported.", name: "Student name", detail: "Programme · University", isPlaceholder: true },
-  { quote: "Replace this text with a real review from a student you have supported.", name: "Student name", detail: "Programme · University", isPlaceholder: true },
-  { quote: "Replace this text with a real review from a student you have supported.", name: "Student name", detail: "Programme · University", isPlaceholder: true },
+  { quote: "The two-day SEM workshop using AMOS was very insightful and well-structured. Dr. Ganasoundari Ma’am demonstrated deep expertise and explained the concepts clearly. We learned about CFA, model testing, model fitness, and path analysis, along with advanced topics like mediation and moderation. Overall, it was a valuable learning experience that laid a strong foundation for exploring AMOS further and applying it in future research..", name: "Padma Kiran", detail: "", isPlaceholder: true },
+  { quote: "Found the workshop on meta-analysis extremely useful and informative. Thank you, Gana Ma'am, for such a lively and interactive class. The concepts were well explained and all our doubts were cleared. I would highly recommend this workshop for anyone who is interested in systematic analysis and meta-analysis.", name: "Sangeeta Sen", detail: "", isPlaceholder: true },
+  { quote: "Ganasoundari madam delivered a crisp and clear lecture in just 3 hours for us to understand how to use mendeley in a very effective way. Wonderful lecture", name: "Kala Abraham", detail: "", isPlaceholder: true },
 ];
 
 export function Testimonials() {
