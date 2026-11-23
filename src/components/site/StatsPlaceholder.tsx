@@ -12,9 +12,9 @@ const STATS = [
 export function StatsPlaceholder() {
   const hasPlaceholders = STATS.some((s) => s.isPlaceholder);
   return (
-    <div className="reveal mt-14 rounded-2xl border border-dashed border-gold/60 bg-gold-soft/40 p-6 sm:p-8">
+    <div className="reveal mt-14 rounded-2xl border border-dashed border-primary/40 bg-accent p-6 sm:p-8">
       {hasPlaceholders && (
-        <p className="text-center text-xs font-semibold tracking-[0.18em] text-gold-deep uppercase">
+        <p className="text-center text-xs font-semibold tracking-[0.18em] text-magenta uppercase">
           Placeholder — figures to be added
         </p>
       )}
@@ -22,7 +22,7 @@ export function StatsPlaceholder() {
         {STATS.map((s, i) => (
           <div key={i}>
             <dt className="sr-only">{s.label}</dt>
-            <dd className="font-serif text-4xl font-semibold text-foreground">{s.value}</dd>
+            <dd className="font-serif text-4xl font-semibold text-heading">{s.value}</dd>
             <dd className="mt-1 text-sm text-muted-foreground">{s.label}</dd>
           </div>
         ))}

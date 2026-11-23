@@ -27,17 +27,18 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
-  --color-primary-soft: var(--primary-soft);
+  --color-primary-deep: var(--primary-deep);
+  --color-heading: var(--heading);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
-  --color-gold: var(--gold);
-  --color-gold-deep: var(--gold-deep);
-  --color-gold-soft: var(--gold-soft);
-  --color-gold-foreground: var(--gold-foreground);
+  --color-magenta: var(--magenta);
+  --color-magenta-deep: var(--magenta-deep);
+  --color-magenta-soft: var(--magenta-soft);
+  --color-magenta-foreground: var(--magenta-foreground);
   --color-whatsapp: var(--whatsapp);
   --color-whatsapp-foreground: var(--whatsapp-foreground);
   --color-ink-muted: var(--ink-muted);
@@ -62,65 +63,75 @@
   --color-sidebar-ring: var(--sidebar-ring);
   --shadow-soft: var(--shadow-soft-value);
   --shadow-lift: var(--shadow-lift-value);
-  --shadow-gold: var(--shadow-gold-value);
+  --shadow-brand: var(--shadow-brand-value);
 }
 
 :root {
   --radius: 0.875rem;
-  /* Brand: navy #12263F, gold #C9A227, cream #FAF8F3 */
-  --background: oklch(0.979 0.007 88.6);
-  --foreground: oklch(0.266 0.054 254.9);
-  --card: oklch(0.995 0.003 88);
-  --card-foreground: oklch(0.266 0.054 254.9);
-  --popover: oklch(0.995 0.003 88);
-  --popover-foreground: oklch(0.266 0.054 254.9);
-  --primary: oklch(0.266 0.054 254.9);
-  --primary-foreground: oklch(0.979 0.007 88.6);
-  --primary-soft: oklch(0.34 0.06 254);
-  --secondary: oklch(0.948 0.014 88);
-  --secondary-foreground: oklch(0.266 0.054 254.9);
-  --muted: oklch(0.948 0.012 88);
-  --muted-foreground: oklch(0.47 0.03 255);
-  --accent: oklch(0.94 0.04 90);
-  --accent-foreground: oklch(0.266 0.054 254.9);
-  --gold: oklch(0.728 0.138 89.7);
-  --gold-deep: oklch(0.56 0.11 85);
-  --gold-soft: oklch(0.93 0.05 90);
-  --gold-foreground: oklch(0.22 0.045 254.9);
+  /* Brand (from the official logo): olive #718B35, deep olive #526B27, magenta #92245F,
+     white #FFFFFF, off-white #F8F8F3, light olive #EDF1E3, charcoal #292929 */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.281 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.281 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.281 0 0);
+  --primary: oklch(0.598 0.117 124.1);
+  --primary-foreground: oklch(1 0 0);
+  --primary-deep: oklch(0.492 0.099 126.8);
+  --heading: oklch(0.492 0.099 126.8);
+  --secondary: oklch(0.978 0.007 106.5);
+  --secondary-foreground: oklch(0.281 0 0);
+  --muted: oklch(0.978 0.007 106.5);
+  --muted-foreground: oklch(0.473 0.011 106.8);
+  --accent: oklch(0.951 0.019 119.8);
+  --accent-foreground: oklch(0.492 0.099 126.8);
+  --magenta: oklch(0.455 0.155 352.3);
+  --magenta-deep: oklch(0.393 0.134 352.1);
+  --magenta-soft: oklch(0.949 0.017 343.6);
+  --magenta-foreground: oklch(1 0 0);
   --whatsapp: oklch(0.52 0.13 155);
   --whatsapp-foreground: oklch(0.99 0 0);
-  --ink-muted: oklch(0.83 0.02 255);
+  --ink-muted: oklch(0.907 0.04 121.2);
   --destructive: oklch(0.55 0.2 27);
   --destructive-foreground: oklch(0.99 0 0);
-  --border: oklch(0.9 0.015 88);
-  --input: oklch(0.86 0.018 88);
-  --ring: oklch(0.56 0.11 85);
-  --chart-1: oklch(0.728 0.138 89.7);
-  --chart-2: oklch(0.266 0.054 254.9);
-  --chart-3: oklch(0.5 0.06 254);
-  --chart-4: oklch(0.85 0.08 90);
-  --chart-5: oklch(0.65 0.04 255);
-  --sidebar: oklch(0.979 0.007 88.6);
-  --sidebar-foreground: oklch(0.266 0.054 254.9);
-  --sidebar-primary: oklch(0.266 0.054 254.9);
-  --sidebar-primary-foreground: oklch(0.979 0.007 88.6);
-  --sidebar-accent: oklch(0.948 0.014 88);
-  --sidebar-accent-foreground: oklch(0.266 0.054 254.9);
-  --sidebar-border: oklch(0.9 0.015 88);
-  --sidebar-ring: oklch(0.56 0.11 85);
+  --border: oklch(0.914 0.015 115.1);
+  --input: oklch(0.887 0.02 115);
+  --ring: oklch(0.598 0.117 124.1);
+  --chart-1: oklch(0.598 0.117 124.1);
+  --chart-2: oklch(0.455 0.155 352.3);
+  --chart-3: oklch(0.492 0.099 126.8);
+  --chart-4: oklch(0.887 0.038 120.2);
+  --chart-5: oklch(0.473 0.011 106.8);
+  --sidebar: oklch(0.978 0.007 106.5);
+  --sidebar-foreground: oklch(0.281 0 0);
+  --sidebar-primary: oklch(0.598 0.117 124.1);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.951 0.019 119.8);
+  --sidebar-accent-foreground: oklch(0.492 0.099 126.8);
+  --sidebar-border: oklch(0.914 0.015 115.1);
+  --sidebar-ring: oklch(0.598 0.117 124.1);
 
-  --shadow-soft-value: 0 1px 2px oklch(0.266 0.054 254.9 / 0.04),
-    0 8px 24px -12px oklch(0.266 0.054 254.9 / 0.14);
-  --shadow-lift-value: 0 2px 4px oklch(0.266 0.054 254.9 / 0.05),
-    0 24px 48px -20px oklch(0.266 0.054 254.9 / 0.28);
-  --shadow-gold-value: 0 10px 30px -10px oklch(0.728 0.138 89.7 / 0.55);
+  --shadow-soft-value: 0 1px 2px oklch(0.281 0 0 / 0.04),
+    0 8px 24px -12px oklch(0.416 0.081 127.9 / 0.16);
+  --shadow-lift-value: 0 2px 4px oklch(0.281 0 0 / 0.05),
+    0 24px 48px -20px oklch(0.416 0.081 127.9 / 0.3);
+  --shadow-brand-value: 0 10px 28px -12px oklch(0.598 0.117 124.1 / 0.6);
+  /* Light hero wash: white into light olive. */
   --gradient-hero: linear-gradient(
-    160deg,
-    oklch(0.22 0.05 255) 0%,
-    oklch(0.266 0.054 254.9) 55%,
-    oklch(0.31 0.06 250) 100%
+    165deg,
+    oklch(1 0 0) 0%,
+    oklch(0.978 0.007 106.5) 45%,
+    oklch(0.951 0.019 119.8) 100%
   );
-  --gradient-gold: linear-gradient(135deg, oklch(0.78 0.13 90), oklch(0.68 0.13 85));
+  /* Deep olive panels (contact card, footer). */
+  --gradient-olive: linear-gradient(
+    160deg,
+    oklch(0.43 0.085 127.5) 0%,
+    oklch(0.492 0.099 126.8) 60%,
+    oklch(0.53 0.105 125.5) 100%
+  );
+  --gradient-accent-rule: linear-gradient(90deg, oklch(0.455 0.155 352.3), oklch(0.55 0.15 352));
 }
 
 @layer base {
@@ -129,7 +140,7 @@
   }
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5.5rem;
+    scroll-padding-top: 6rem;
   }
   body {
     background-color: var(--color-background);
@@ -143,9 +154,10 @@
   h4 {
     font-family: var(--font-serif);
     letter-spacing: -0.01em;
+    color: var(--color-heading);
   }
   :focus-visible {
-    outline: 2px solid var(--gold-deep);
+    outline: 2px solid var(--magenta);
     outline-offset: 3px;
   }
   @media (prefers-reduced-motion: reduce) {
@@ -159,8 +171,8 @@
   background: var(--gradient-hero);
 }
 
-@utility bg-gold-gradient {
-  background: var(--gradient-gold);
+@utility bg-olive {
+  background: var(--gradient-olive);
 }
 
 @utility eyebrow {
@@ -169,7 +181,7 @@
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--gold-deep);
+  color: var(--magenta);
 }
 
 @utility container-page {
@@ -182,12 +194,12 @@
   }
 }
 
-@utility gold-rule {
+@utility accent-rule {
   display: block;
   height: 2px;
   width: 3rem;
   border-radius: 999px;
-  background: var(--gradient-gold);
+  background: var(--gradient-accent-rule);
 }
 
 /* Scroll reveal: elements start hidden only once JS marks the document ready. */

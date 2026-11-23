@@ -51,8 +51,8 @@ export function WhyUs() {
               height={700}
               className="aspect-[9/7] w-full rounded-3xl object-cover shadow-lift"
             />
-            <div className="absolute -right-3 -bottom-5 rounded-2xl bg-primary px-5 py-4 text-primary-foreground shadow-lift sm:-right-6">
-              <p className="font-serif text-lg font-semibold">Guidance, not shortcuts.</p>
+            <div className="absolute -right-3 -bottom-5 rounded-2xl bg-primary-deep px-5 py-4 text-primary-foreground shadow-lift sm:-right-6">
+              <p className="font-serif text-lg font-semibold text-primary-foreground">Guidance, not shortcuts.</p>
               <p className="text-sm text-ink-muted">Academic integrity comes first.</p>
             </div>
           </div>
@@ -74,11 +74,11 @@ export function WhyUs() {
               className="reveal flex gap-4 rounded-2xl border border-border bg-card p-6 shadow-soft"
               style={{ ["--reveal-delay" as string]: `${(i % 3) * 80}ms` }}
             >
-              <span className="grid size-11 shrink-0 place-items-center rounded-full bg-gold-soft text-gold-deep">
+              <span className="grid size-11 shrink-0 place-items-center rounded-full bg-accent text-magenta">
                 <Icon className="size-5" aria-hidden="true" />
               </span>
               <div>
-                <h3 className="text-lg font-semibold text-foreground">{title}</h3>
+                <h3 className="text-lg font-semibold text-heading">{title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{text}</p>
               </div>
             </li>

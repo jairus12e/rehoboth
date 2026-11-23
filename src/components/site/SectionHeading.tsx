@@ -13,17 +13,17 @@ export function SectionHeading({ eyebrow, title, intro, align = "center", tone =
   const center = align === "center";
   return (
     <div className={cn("reveal max-w-2xl", center && "mx-auto text-center")}>
-      <p className={cn("eyebrow", tone === "dark" && "text-gold")}>{eyebrow}</p>
+      <p className={cn("eyebrow", tone === "dark" && "text-ink-muted")}>{eyebrow}</p>
       <h2
         id={id}
         className={cn(
           "mt-3 text-3xl leading-tight font-semibold sm:text-4xl",
-          tone === "dark" ? "text-primary-foreground" : "text-foreground",
+          tone === "dark" ? "text-primary-foreground" : "text-heading",
         )}
       >
         {title}
       </h2>
-      <span className={cn("gold-rule mt-5", center && "mx-auto")} />
+      <span className={cn("accent-rule mt-5", center && "mx-auto")} />
       {intro && (
         <p
           className={cn(

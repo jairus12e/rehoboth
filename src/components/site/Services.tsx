@@ -67,13 +67,13 @@ export function Services() {
           {SERVICES.map(({ icon: Icon, title, text }, i) => (
             <li
               key={title}
-              className="reveal group relative flex flex-col rounded-2xl border border-border bg-card p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold/60 hover:shadow-lift"
+              className="reveal group relative flex flex-col rounded-2xl border border-border bg-card p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lift"
               style={{ ["--reveal-delay" as string]: `${(i % 4) * 70}ms` }}
             >
-              <span className="grid size-12 place-items-center rounded-xl bg-primary text-gold transition-transform duration-300 group-hover:scale-105">
+              <span className="grid size-12 place-items-center rounded-xl bg-accent text-primary-deep transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
                 <Icon className="size-6" aria-hidden="true" />
               </span>
-              <h3 className="mt-5 text-lg leading-snug font-semibold text-foreground">{title}</h3>
+              <h3 className="mt-5 text-lg leading-snug font-semibold text-heading">{title}</h3>
               <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">{text}</p>
             </li>
           ))}

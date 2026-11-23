@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Rehoboth Academic Services" },
       { name: "description", content: "Thesis and academic support for Master's and PhD scholars in Bengaluru." },
-      { name: "theme-color", content: "#12263F" },
+      { name: "theme-color", content: "#FFFFFF" },
       { property: "og:title", content: "Rehoboth Academic Services" },
       { property: "og:description", content: "Thesis and academic support for Master's and PhD scholars in Bengaluru." },
       { property: "og:type", content: "website" },

@@ -17,19 +17,18 @@ const FIELDS = [
 
 export function WhoWeHelp() {
   return (
-    <section aria-labelledby="who-title" className="bg-hero relative overflow-hidden py-20 sm:py-28">
+    <section aria-labelledby="who-title" className="relative overflow-hidden bg-accent py-20 sm:py-28">
       <img
         src={unsplash(IMAGES.students, 1600, 900)}
         alt=""
         aria-hidden="true"
         loading="lazy"
         decoding="async"
-        className="absolute inset-0 h-full w-full object-cover opacity-10"
+        className="absolute inset-0 h-full w-full object-cover opacity-[0.06] mix-blend-multiply"
       />
       <div className="container-page relative">
         <SectionHeading
           id="who-title"
-          tone="dark"
           eyebrow="Who we help"
           title="Supporting scholars across disciplines"
           intro="Wherever you are in your academic journey, we meet you there with guidance suited to your level and field."
@@ -38,12 +37,12 @@ export function WhoWeHelp() {
           {LEVELS.map(({ icon: Icon, title, text }, i) => (
             <li
               key={title}
-              className="reveal rounded-2xl border border-primary-foreground/10 bg-primary-foreground/5 p-7 backdrop-blur-sm"
+              className="reveal rounded-2xl border border-border bg-card p-7 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
               style={{ ["--reveal-delay" as string]: `${i * 90}ms` }}
             >
-              <Icon className="size-8 text-gold" aria-hidden="true" />
-              <h3 className="mt-4 text-xl font-semibold text-primary-foreground">{title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-muted">{text}</p>
+              <Icon className="size-8 text-magenta" aria-hidden="true" />
+              <h3 className="mt-4 text-xl font-semibold text-heading">{title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{text}</p>
             </li>
           ))}
         </ul>
@@ -51,9 +50,9 @@ export function WhoWeHelp() {
           {FIELDS.map(({ icon: Icon, label }) => (
             <li
               key={label}
-              className="flex items-center gap-2 rounded-full border border-gold/40 px-4 py-2 text-sm font-medium text-primary-foreground"
+              className="flex items-center gap-2 rounded-full border border-primary/30 bg-card px-4 py-2 text-sm font-medium text-primary-deep"
             >
-              <Icon className="size-4 text-gold" aria-hidden="true" />
+              <Icon className="size-4 text-primary" aria-hidden="true" />
               {label}
             </li>
           ))}

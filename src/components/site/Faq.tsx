@@ -51,9 +51,9 @@ export function Faq() {
             <AccordionItem
               key={f.q}
               value={`item-${i}`}
-              className="rounded-2xl border border-border bg-card px-5 shadow-soft data-[state=open]:border-gold/60 sm:px-6"
+              className="rounded-2xl border border-border bg-card px-5 shadow-soft data-[state=open]:border-primary/50 data-[state=open]:bg-accent/50 sm:px-6"
             >
-              <AccordionTrigger className="py-5 font-serif text-base font-semibold text-foreground hover:no-underline sm:text-lg">
+              <AccordionTrigger className="py-5 font-serif text-base font-semibold text-heading hover:text-magenta hover:no-underline sm:text-lg">
                 {f.q}
               </AccordionTrigger>
               <AccordionContent className="pb-5 text-sm leading-relaxed text-muted-foreground sm:text-base">

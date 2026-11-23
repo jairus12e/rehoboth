@@ -27,7 +27,7 @@ const STEPS = [
 
 export function Process() {
   return (
-    <section id="process" aria-labelledby="process-title" className="bg-secondary/60 py-20 sm:py-28">
+    <section id="process" aria-labelledby="process-title" className="bg-secondary py-20 sm:py-28">
       <div className="container-page grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
         <div>
           <SectionHeading
@@ -53,7 +53,7 @@ export function Process() {
         <ol className="relative">
           <span
             aria-hidden="true"
-            className="absolute top-6 bottom-6 left-6 w-px bg-gradient-to-b from-gold via-gold/50 to-transparent"
+            className="absolute top-6 bottom-6 left-6 w-px bg-gradient-to-b from-primary via-primary/40 to-transparent"
           />
           {STEPS.map(({ icon: Icon, title, text }, i) => (
             <li
@@ -61,14 +61,14 @@ export function Process() {
               className="reveal relative flex gap-6 pb-10 last:pb-0"
               style={{ ["--reveal-delay" as string]: `${i * 90}ms` }}
             >
-              <span className="relative z-10 grid size-12 shrink-0 place-items-center rounded-full border-2 border-gold bg-primary text-gold shadow-soft">
+              <span className="relative z-10 grid size-12 shrink-0 place-items-center rounded-full border-4 border-accent bg-primary text-primary-foreground shadow-soft">
                 <Icon className="size-5" aria-hidden="true" />
               </span>
               <div className="rounded-2xl border border-border bg-card p-6 shadow-soft">
-                <p className="text-xs font-semibold tracking-[0.18em] text-gold-deep uppercase">
+                <p className="text-xs font-semibold tracking-[0.18em] text-magenta uppercase">
                   Step {i + 1}
                 </p>
-                <h3 className="mt-1.5 text-xl font-semibold text-foreground">{title}</h3>
+                <h3 className="mt-1.5 text-xl font-semibold text-heading">{title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">{text}</p>
               </div>
             </li>

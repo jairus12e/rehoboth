@@ -17,7 +17,7 @@ export function FloatingActions() {
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 p-3 backdrop-blur-md md:hidden">
         <a
           href={TEL_HREF}
-          className="bg-gold-gradient flex h-12 w-full items-center justify-center gap-2 rounded-full font-semibold text-gold-foreground shadow-gold"
+          className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-magenta font-semibold text-magenta-foreground shadow-soft transition-colors hover:bg-magenta-deep"
         >
           <Phone className="size-4" aria-hidden="true" /> Call Now · {SITE.phoneDisplay}
         </a>

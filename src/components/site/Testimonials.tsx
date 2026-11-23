@@ -13,7 +13,7 @@ const TESTIMONIALS = [
 
 export function Testimonials() {
   return (
-    <section aria-labelledby="testimonials-title" className="bg-secondary/60 py-20 sm:py-28">
+    <section aria-labelledby="testimonials-title" className="bg-secondary py-20 sm:py-28">
       <div className="container-page">
         <SectionHeading
           id="testimonials-title"
@@ -24,20 +24,20 @@ export function Testimonials() {
           {TESTIMONIALS.map((t, i) => (
             <li
               key={i}
-              className="reveal relative flex flex-col rounded-2xl border border-dashed border-gold/60 bg-card p-7 shadow-soft"
+              className="reveal relative flex flex-col rounded-2xl border border-dashed border-primary/40 bg-card p-7 shadow-soft"
               style={{ ["--reveal-delay" as string]: `${i * 90}ms` }}
             >
               {t.isPlaceholder && (
-                <span className="absolute top-4 right-4 rounded-full bg-gold-soft px-2.5 py-1 text-[0.65rem] font-semibold tracking-wider text-gold-deep uppercase">
+                <span className="absolute top-4 right-4 rounded-full bg-magenta-soft px-2.5 py-1 text-[0.65rem] font-semibold tracking-wider text-magenta uppercase">
                   Placeholder
                 </span>
               )}
-              <Quote className="size-8 text-gold" aria-hidden="true" />
+              <Quote className="size-8 text-magenta/80" aria-hidden="true" />
               <blockquote className="mt-4 flex-1 font-serif text-lg leading-relaxed text-foreground italic">
                 “{t.quote}”
               </blockquote>
               <div className="mt-6 border-t border-border pt-4">
-                <p className="font-semibold text-foreground">{t.name}</p>
+                <p className="font-semibold text-heading">{t.name}</p>
                 <p className="text-sm text-muted-foreground">{t.detail}</p>
               </div>
             </li>

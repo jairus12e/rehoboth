@@ -59,7 +59,7 @@ export function Contact() {
 
   const inputCls = (invalid: boolean) =>
     cn(
-      "h-12 rounded-xl border-input bg-background text-base shadow-none focus-visible:ring-2 focus-visible:ring-gold",
+      "h-12 rounded-xl border-input bg-background text-base shadow-none focus-visible:ring-2 focus-visible:ring-primary",
       invalid && "border-destructive",
     );
 
@@ -85,7 +85,7 @@ export function Contact() {
                 const err = errors[f.name];
                 return (
                   <div key={f.name} className="space-y-2">
-                    <Label htmlFor={f.name} className="text-sm font-semibold text-foreground">
+                    <Label htmlFor={f.name} className="text-sm font-semibold text-primary-deep">
                       {f.label}
                     </Label>
                     <Input
@@ -107,7 +107,7 @@ export function Contact() {
                 );
               })}
               <div className="space-y-2 sm:col-span-2">
-                <Label htmlFor="message" className="text-sm font-semibold text-foreground">
+                <Label htmlFor="message" className="text-sm font-semibold text-primary-deep">
                   How can we help?
                 </Label>
                 <Textarea
@@ -126,7 +126,7 @@ export function Contact() {
                 )}
               </div>
             </div>
-            <Button type="submit" variant="navy" size="xl" className="mt-7 w-full sm:w-auto">
+            <Button type="submit" variant="brand" size="xl" className="mt-7 w-full sm:w-auto">
               <Send aria-hidden="true" /> Send via WhatsApp
             </Button>
             <p id="form-note" className="mt-4 text-xs leading-relaxed text-muted-foreground">
@@ -140,16 +140,16 @@ export function Contact() {
           </form>
 
           <div className="reveal flex flex-col gap-5" style={{ ["--reveal-delay" as string]: "120ms" }}>
-            <div className="rounded-3xl bg-hero p-7 text-primary-foreground shadow-lift">
-              <p className="eyebrow text-gold">Call or message</p>
+            <div className="rounded-3xl bg-olive p-7 text-primary-foreground shadow-lift">
+              <p className="eyebrow text-ink-muted">Call or message</p>
               <a
                 href={TEL_HREF}
-                className="mt-2 block font-serif text-3xl font-semibold text-primary-foreground hover:text-gold"
+                className="mt-2 block font-serif text-3xl font-semibold text-primary-foreground transition-colors hover:text-ink-muted"
               >
                 {SITE.phoneDisplay}
               </a>
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                <Button asChild variant="gold" size="xl">
+                <Button asChild variant="onDark" size="xl">
                   <a href={TEL_HREF}>
                     <Phone aria-hidden="true" /> Call Now
                   </a>
@@ -161,7 +161,7 @@ export function Contact() {
                 </Button>
               </div>
               <div className="mt-7 flex gap-3 border-t border-primary-foreground/15 pt-6">
-                <MapPin className="mt-0.5 size-5 shrink-0 text-gold" aria-hidden="true" />
+                <MapPin className="mt-0.5 size-5 shrink-0 text-ink-muted" aria-hidden="true" />
                 <address className="text-sm leading-relaxed text-ink-muted not-italic">{FULL_ADDRESS}</address>
               </div>
             </div>
